@@ -1,2 +1,2 @@
-# LInux-Journy
-I started my jounry for learning linux , I documents every command I will practice during this jounry 
+# Linux-Journey
+I started my journey for learning Linux. I document every command I will practice during this jounry 
